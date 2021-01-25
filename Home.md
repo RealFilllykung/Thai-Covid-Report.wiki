@@ -27,9 +27,9 @@ thaiCovid
 # Commands
 Here is the list of all commands I have created\
 **Today Case Command**
-- getTodyInfected()
-- getTodayRecovered()
-- getTodayUpdateDate()
+- [getTodyInfected()](https://github.com/RealFilllykung/Thai-Covid-Report/wiki/getTodyInfected())
+- [getTodayRecovered()](https://github.com/RealFilllykung/Thai-Covid-Report/wiki/getTodayRecovered())
+- [getTodayUpdateDate()](https://github.com/RealFilllykung/Thai-Covid-Report/wiki/getTodayUpdateDate())
 
 **Total Case Command**
-- getTotalConfirmedCase()
+- [getTotalConfirmedCase()](https://github.com/RealFilllykung/Thai-Covid-Report/wiki/getTotalConfirmedCase())
