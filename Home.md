@@ -8,7 +8,7 @@ npm install thai-covid-report
 ```
 After you install the package, you will be able to use the command I have prepared for you. Most of the commands will have the same usage format. Here is an example of the most frequent usage style. (Get the amount of today's new confirmed infected case example)
 >todayInfected.js
-```
+```javascript
 //Import the package
 const thaiCovid = require('thai-covid-report')
 
