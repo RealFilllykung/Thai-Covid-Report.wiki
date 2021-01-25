@@ -2,7 +2,7 @@
 This command is to get today's new infected case.
 # Sample Usage
 >todayInfected.js
-```
+```javascript
 //Import the package
 const thaiCovid = require('thai-covid-report')
 
