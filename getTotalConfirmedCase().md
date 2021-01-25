@@ -2,7 +2,7 @@
 This command is to get the total confirmed case.
 # Sample Usage
 >totalConfirmed.js
-```
+```javascript
 //Import the package
 const thaiCovid = require('thai-covid-report')
 
