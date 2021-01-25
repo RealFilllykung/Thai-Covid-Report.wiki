@@ -2,7 +2,7 @@
 This command is to get the latest update date of API.
 # Sample Usage
 >todayUpdateDate.js
-```
+```javascript
 //Import the package
 const thaiCovid = require('thai-covid-report')
 
