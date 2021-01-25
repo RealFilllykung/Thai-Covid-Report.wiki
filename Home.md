@@ -23,7 +23,7 @@ thaiCovid
         }
     )
 ```
-
+You can also go see the example use case inside the Examples folder.
 # Commands
 Here is the list of all commands I have created\
 **Today Case Command**
