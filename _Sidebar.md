@@ -6,7 +6,7 @@
 - [getTodayRecovered()](https://github.com/RealFilllykung/Thai-Covid-Report/wiki/getTodayRecovered())
 - [getTodayUpdateDate()](https://github.com/RealFilllykung/Thai-Covid-Report/wiki/getTodayUpdateDate())
 - [getTodayHospitalized()](https://github.com/RealFilllykung/Thai-Covid-Report/wiki/getTodayHospitalized())
-- [getTodayDeath()](https://github.com/RealFilllykung/Thai-Covid-Report/wiki/getTodayDeath()))
+- [getTodayDeath()](https://github.com/RealFilllykung/Thai-Covid-Report/wiki/getTodayDeath())
 
 **Total Report**
 - [getTotalConfirmedCase()](https://github.com/RealFilllykung/Thai-Covid-Report/wiki/getTotalConfirmedCase())
